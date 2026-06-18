@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --cream: #f7f5f0;
+  --beige: #e8e4dc;
+  --charcoal: #2c2c2c;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--cream);
+  color: var(--charcoal);
+}
+
+::selection {
+  background: #e5d4d2;
+  color: #2c2c2c;
+}
